@@ -1,0 +1,80 @@
+# עסק הסקוישים של נויה — Generative Engine Optimization Map
+
+> Noya's Squishies is a business centered around squishy toys — soft, squeezable collectible figures that are popular among kids and teens. The brand has a personal, youthful feel with the owner's name embedded in the business name, suggesting a passion-driven or small/boutique venture with a fun, playful identity.
+
+---
+
+## Pages
+
+### בית
+https://example.com
+ברוכים הבאים לעסק הסקוישים של נויה – חנות צעצועי סקוישי רכים וסוחטים שאספנו באהבה. מצאו דמויות חמודות, מתנות מושלמות ולהיטים כמו big bad toystore. הכנסו עכשיו לעולם של כיף!
+
+### אודות
+https://example.com/about
+עסק קטן ומלא תשוקה שנולד מאהבה לצעצועים רכים. גלו מי זאת נויה, למה בחרנו בסקוישים, ואיך אנחנו מביאים לכם את hot toys spider man ועוד הפתעות. בואו להכיר מקרוב!
+
+### רעיונות למתנות
+https://example.com/gift-ideas
+מחפשים מתנה מושלמת? אצלנו תמצאו רעיונות מקוריים עם fall guys toys, דמויות אספנות וצעצועי סחיטה שילדים ומתבגרים מתים עליהם. גלו את המתנה שתעלה חיוך ענק עוד היום!
+
+### שאלות נפוצות ויצירת קשר
+https://example.com/contact
+שאלות נפוצות על star trek collectibles, משלוחים או התאמה אישית? צרו קשר עם נויה – אנחנו תמיד זמינים לעזור לכם לבחור את הסקוישי המושלם. כתבו לנו, נשמח לענות!
+
+### Products
+https://example.com/products
+המוצרים שלנו - עסק הסקוישים של נויה
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - עסק הסקוישים של נויה
+
+### Category
+https://example.com/category/:slug
+מוצרים - עסק הסקוישים של נויה
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עסק הסקוישים של נויה
+Noya's Squishies is a business centered around squishy toys — soft, squeezable collectible figures that are popular among kids and teens. The brand has a personal, youthful feel with the owner's name embedded in the business name, suggesting a passion-driven or small/boutique venture with a fun, playful identity.
+
+## Target Audience
+- משפחות צעירות וילדים אספנים
+- קונים מתנות הורים
+- סקוישים
+
+## Industry
+Toys & Collectibles
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
